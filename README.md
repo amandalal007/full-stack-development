@@ -1,40 +1,18 @@
-# 🎵 Pocketfy — Music Streaming Web App
+# Pocketfy
 
-<p align="center">
-  <img src="https://img.shields.io/badge/stack-Node.js%20%2B%20Express%20%2B%20MongoDB-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/frontend-HTML%2FCSS%2FJS-orange?style=flat-square" />
-  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" />
-</p>
+Full-stack music streaming app built with Node.js, Express and MongoDB.
 
-**Pocketfy** is a full-stack music streaming web application built during coursework. It demonstrates a complete client–server architecture with authentication, playlist management, and search.
+## Features
 
-## ✨ Features
+- User authentication
+- Playlists: create, manage and play
+- Search across the catalogue
+- REST API backend with Express, data modelled in MongoDB
 
-- 🔐 User **authentication** (register / login)
-- 📃 **Playlist** creation & management
-- 🔎 **Search** for songs and artists
-- ⚡ Dynamic content via **AJAX**
-- 🗄️ **MongoDB** persistence
+## Stack
 
-## 🧱 Architecture
+Node.js · Express · MongoDB · HTML · CSS · JavaScript
 
-```
-index.html / style.css / script.js   # frontend
-server.js / fsmusiccrud.js           # Express backend + CRUD
-register/                            # auth flows
-data.json / songs.txt                # sample data
-```
+## Author
 
-## 🚀 Getting Started
-
-```bash
-npm install
-npm start                 # starts the Express server
-# open http://localhost:3000 (or the configured port)
-```
-
-Requires a running MongoDB instance (local or Atlas).
-
-## 📄 License
-
-MIT.
+[Aman Dalal](https://github.com/amandalal007) — final-year BCA, CHRIST (Deemed to be University), Bengaluru.
